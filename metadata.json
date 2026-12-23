@@ -1,0 +1,6 @@
+{
+  "name": "HavenStay — Hostel Management System",
+  "description": "A local browser-based hostel management system for tracking rooms, residents, occupancy, and monthly fee payments using LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
