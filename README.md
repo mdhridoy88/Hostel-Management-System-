@@ -1,1 +1,2 @@
-# hostel management systemhttps://gorgeous-dolphin-39d2a6.netlify.app/
+# hostel management system
+https://02-hostel-management-system.netlify.app/
